@@ -1,7 +1,7 @@
 process.env.DB_PATH = ':memory:';
 
 const request = require('supertest');
-const app = require('../src/server');
+const { app } = require('../src/server');
 const { closeDb } = require('../src/db');
 
 afterAll(() => closeDb());
