@@ -1,0 +1,26 @@
+{
+  "items": [
+    {
+      "title": "The 5 Jobs AI Agents Actually Do Well Today (And 5 They Don't)",
+      "angle": "A definitive, authoritative capability map that gives practitioners and executives a clear, at-a-glance decision tool for AI agent deployment — separating hype from production-ready reality across 10 specific task categories.",
+      "outline": "1. Introduction: The gap between AI agent demos and real production value (Gartner 40% prediction vs. MIT 95% pilot failure stat). 2. The 5 jobs agents excel at today: customer service automation, software development assistance, document processing, sales pipeline automation, supply chain/IoT monitoring — with concrete ROI data for each. 3. The 5 jobs agents consistently fail at: long autonomous multi-step workflows, accountability-heavy decisions (clinical/legal/ethical), creative ideation, empathetic/interpersonal work, and security-sensitive operations. 4. The common DNA of success vs. failure: structured data, bounded scope, clear success criteria, limited downside risk vs. ambiguity, judgment, and adversarial conditions. 5. Takeaway: How to use this map to scope your own AI agent deployment wisely.",
+      "target_length": "1200 words",
+      "tone": "informative"
+    },
+    {
+      "title": "85% Accuracy Sounds Great — Until the Math Destroys Your AI Agent",
+      "angle": "A contrarian, data-driven piece exposing the compounding error problem most AI deployment articles ignore: why per-step accuracy that looks impressive on paper translates to catastrophic failure rates in real multi-step workflows — and what organizations must do differently as a result.",
+      "outline": "1. Hook: The stat that reframes everything — an agent with 85% per-step accuracy succeeds only ~20% of the time over a 10-step workflow. 2. Walk through the math visually: compound probability decay across 5, 8, 10, and 15-step workflows at various accuracy levels. 3. Why this explains the 95% enterprise AI pilot failure rate (MIT, 2025) — pilots look great in demos (short tasks) but collapse in production (long chains). 4. The fix: how winning organizations redesign workflows around bounded autonomy — shorter task chains, human checkpoints, and well-scoped agents rather than fully autonomous pipelines. 5. Conclusion: The organizations winning with AI agents aren't the most ambitious — they're the most disciplined about scope.",
+      "target_length": "900 words",
+      "tone": "analytical"
+    },
+    {
+      "title": "Why Some Jobs Should Never Go to an AI Agent — The Accountability Gap",
+      "angle": "A thought-leadership piece reframing AI agent limitations: the real barrier isn't technical capability, but liability, moral accountability, and professional judgment. Explores where business leaders, doctors, lawyers, and architects are drawing the line — and why that boundary matters far more than any benchmark score.",
+      "outline": "1. Introduction: Reframe the core question — not 'Can the AI do this task?' but 'Who is responsible when it goes wrong?' 2. The accountability gap defined: tasks in law, medicine, architecture, and high-stakes finance where professionals bear personal liability — and why technically accurate AI still cannot substitute. 3. The security dimension: how prompt injection, memory poisoning, and cascading failures mean autonomy and risk scale together (e.g., the AI email assistant hijacking proof-of-concept; Claude Code misuse disclosed Nov. 2025). 4. Where C-suite leaders are drawing the line: how forward-thinking organizations build human-in-the-loop checkpoints into agent workflows for any decision with irreversible consequences. 5. Organizational and ethical takeaway: bounded autonomy isn't a limitation to overcome — it's a design principle to embrace.",
+      "target_length": "1000 words",
+      "tone": "thought leadership"
+    }
+  ],
+  "total_articles": 3
+}
