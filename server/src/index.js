@@ -2,6 +2,7 @@ const express = require('express');
 const cors = require('cors');
 const authRouter = require('./routes/auth');
 const teamsRouter = require('./routes/teams');
+const ticketsRouter = require('./routes/tickets');
 
 const app = express();
 
@@ -14,6 +15,7 @@ app.get('/api/health', (_req, res) => {
 
 app.use('/api', authRouter);
 app.use('/api', teamsRouter);
+app.use('/api', ticketsRouter);
 
 const PORT = process.env.PORT || 3000;
 
